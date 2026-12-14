@@ -53,7 +53,7 @@
 /* Begin PBXFileReference section */
 		0039FDF8415F28A276A9FC30 /* RelocTheme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelocTheme.swift; sourceTree = "<group>"; };
 		035CC2FE72BB452213491B08 /* LocationRefreshPresenter.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LocationRefreshPresenter.swift; sourceTree = "<group>"; };
-		055A908CEAA0E3864FAA5C36 /* Reloc.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = Reloc.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		055A908CEAA0E3864FAA5C36 /* Reloc.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = Reloc.app; sourceTree = BUILT_PRODUCTS_DIR; };
 		107C87E85734440925389836 /* RelocApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RelocApp.swift; sourceTree = "<group>"; };
 		1667482196AAB9CC973B453C /* ko */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ko; path = ko.lproj/InfoPlist.strings; sourceTree = "<group>"; };
 		18C48F0F958D64964D9D70E1 /* ar */ = {isa = PBXFileReference; lastKnownFileType = text.plist.strings; name = ar; path = ar.lproj/Localizable.strings; sourceTree = "<group>"; };
@@ -451,12 +451,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = AQ292ZWHX7;
 				INFOPLIST_FILE = Reloc/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.reloc.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.test.xxx;
 				SDKROOT = iphoneos;
 				SWIFT_OBJC_BRIDGING_HEADER = "Reloc/Core/ObjC/Reloc-Bridging-Header.h";
 				TARGETED_DEVICE_FAMILY = "1,2";
@@ -469,12 +470,13 @@
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				CODE_SIGN_IDENTITY = "iPhone Developer";
 				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = AQ292ZWHX7;
 				INFOPLIST_FILE = Reloc/Info.plist;
 				LD_RUNPATH_SEARCH_PATHS = (
 					"$(inherited)",
 					"@executable_path/Frameworks",
 				);
-				PRODUCT_BUNDLE_IDENTIFIER = dev.reloc.ios;
+				PRODUCT_BUNDLE_IDENTIFIER = dev.test.xxx;
 				SDKROOT = iphoneos;
 				SWIFT_OBJC_BRIDGING_HEADER = "Reloc/Core/ObjC/Reloc-Bridging-Header.h";
 				TARGETED_DEVICE_FAMILY = "1,2";
